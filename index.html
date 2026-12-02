@@ -1,449 +1,65 @@
-<!DOCTYPE HTML>
-<html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-    <title>Ryu Adams</title>
-
-    <meta name="author" content="Ryu Adams">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/robot-icon-4.png" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
-  </head>
-
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-
-          <!-- Profile -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Ryu Adams
-                </p>
-                <p>
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Ryu Adams">
+  <title>Ryu Adams</title>
+  <link rel="icon" href="images/favicon/robot-icon-4.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+  <script>try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header container">
+    <a class="wordmark" href="#about">ryu adams</a>
+    <nav aria-label="Main navigation">
+      <a href="#research">research</a>
+      <a href="#projects">projects</a>
+      <a href="#about">about</a>
+      <a href="data/Ryu_Adams_CV.pdf">cv</a>
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"/></svg></button>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div class="intro-copy">
+        <h1 id="name">Ryu Adams</h1>
+        <p class="bio">
                   I am a fourth-year Computer Science B.S. student at <a href="https://samueli.ucla.edu/">UCLA</a>.
                   Currently, I work with Professor Brett Lopez at the <a href="https://vectr-ucla.github.io/">Verifiable and Control-Theoretic Robotics Laboratory</a> (VECTR) on generating time-optimal trajectories for agile robots using NeuralODEs.
                   I am also working with Professor Claire Tomlin at the <a href="https://hybrid.eecs.berkeley.edu/">Hybrid Systems Laboratory</a> (HSL) on adaptive safety in unknown disturbance landscapes.
                   In the past, I have worked with Professor Geoff Hollinger at the <a href="https://research.engr.oregonstate.edu/rdml/home">Robotic Decision Making Laboratory</a> (RDML) on 3D reconstruction using camera-sonar sensor fusion for underwater robot localization and mapping.
                   I am also a <a href="https://ucleads.ucop.edu/">UC LEADS Scholar</a>.
                 </p>
-                <p style="text-align:center">
-                  <a href="mailto:radams4r@ucla.edu">Email</a> &nbsp;/&nbsp;
-                  <a href="data/RYU_RESUME.pdf">Resume</a> &nbsp;/&nbsp;
-                  <a href="https://www.linkedin.com/in/ryu-adams/">LinkedIn</a> &nbsp;/&nbsp;
-                  <!-- <a href="data/RyuAdams-bio.txt">Bio</a> &nbsp;/&nbsp; -->
-                  <!-- <a href="https://scholar.google.com/citations?hl=en&user=YOUR_SCHOLAR_ID">Scholar</a> &nbsp;/&nbsp; -->
-                  <a href="https://github.com/radamsfr/">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%">
-                <a href="images/ryu-drone-spotlight-square.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/ryu-drone-spotlight-square.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Research -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Research</h2>
-                <p>
-                  I am broadly interested in intelligent robotic perception, navigation, and control in challenging environments for human and system safety.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Heres the template for when I publish a paper -->
-          <!-- <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          
-            <tr onmouseout="vbanana_stop()" onmouseover="vbanana_start()" bgcolor="#ffffd0">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one">
-                  <div class="two" id='vbanana_image'>
-                    <img src='images/vbanana_after.jpg' width=100%>
-                  </div>
-                  <img src='images/vbanana_before.jpg' width=100%>
-                </div>
-                <script type="text/javascript">
-                  function vbanana_start() {
-                    document.getElementById('vbanana_image').style.opacity = "1";
-                  }
-
-                  function vbanana_stop() {
-                    document.getElementById('vbanana_image').style.opacity = "0";
-                  }
-                  vbanana_stop()
-                </script>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="https://vision-banana.github.io/">
-                  <span class="papertitle">Image Generators are Generalist Vision Learners</span>
-                </a>
-                <br>
-                <a href="https://gabeur.github.io/">Valentin Gabeur</a>,
-                <a href="https://scholar.google.com/scholar?q=Shangbang+Long">Shangbang Long</a>,
-                <a href="https://pengsongyou.github.io/">Songyou Peng</a>,
-                <a href="https://scholar.google.com/scholar?q=Paul+Voigtlaender">Paul Voigtlaender</a>,
-                <a href="https://kevinshuyangsun.github.io/">Shuyang Sun</a>,
-                <a href="https://scholar.google.com/scholar?q=Yanan+Bao">Yanan Bao</a>,
-                <a href="https://scholar.google.com/scholar?q=Karen+Truong">Karen Truong</a>,
-                <a href="https://scholar.google.com/scholar?q=Zhicheng+Wang">Zhicheng Wang</a>,
-                <a href="https://scholar.google.com/scholar?q=Wenlei+Zhou">Wenlei Zhou</a>,
-                <strong>Jonathan T. Barron</strong>,
-                <a href="https://kylegenova.com/">Kyle Genova</a>,
-                <a href="https://scholar.google.com/scholar?q=Nithish+Kannen">Nithish Kannen</a>,
-                <a href="https://scholar.google.com/scholar?q=Sherry+Ben">Sherry Ben</a>,
-                <a href="https://scholar.google.com/scholar?q=Yandong+Li">Yandong Li</a>,
-                <a href="https://scholar.google.com/scholar?q=Mandy+Guo">Mandy Guo</a>,
-                <a href="https://scholar.google.com/scholar?q=Suhas+Yogin">Suhas Yogin</a>,
-                <a href="https://scholar.google.com/scholar?q=Yiming+Gu">Yiming Gu</a>,
-                <a href="https://scholar.google.com/scholar?q=Huizhong+Chen">Huizhong Chen</a>,
-                <a href="https://www.oliverwang.info/">Oliver Wang</a>,
-                <a href="https://sainingxie.com/">Saining Xie</a>,
-                <a href="https://scholar.google.com/scholar?q=Howard+Zhou">Howard Zhou</a>,
-                <a href="https://kaiminghe.github.io/">Kaiming He</a>,
-                <a href="https://www.cs.princeton.edu/~funk/">Thomas Funkhouser</a>,
-                <a href="https://www.jbalayrac.com/">Jean-Baptiste Alayrac</a>,
-                <a href="https://research.google/people/radu-soricut/">Radu Soricut</a>
-                <br>
-                <em>arXiv</em>, 2026
-                <br>
-                <a href="https://vision-banana.github.io/">project page</a>
-                /
-                <a href="https://arxiv.org/abs/2604.20329">arXiv</a>
-                <p></p>
-                <p>
-                Reducing monodepth, normals, and semantic segmentation tasks to a single RGB-image-prediction task and fine-tuning an image generator (Nano Banana Pro) beats or ~matches specialized models.
-                </p>
-              </td>
-            </tr>
-
-            <tr onmouseout="gr3en_stop()" onmouseover="gr3en_start()">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one">
-                  <div class="two" id='gr3en_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="images/gr3en.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='images/gr3en.jpg' width="160">
-                </div>
-                <script type="text/javascript">
-                  function gr3en_start() {
-                    document.getElementById('gr3en_image').style.opacity = "1";
-                  }
-
-                  function gr3en_stop() {
-                    document.getElementById('gr3en_image').style.opacity = "0";
-                  }
-                  gr3en_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="https://gr3en-relight.github.io/">
-                  <span class="papertitle">GR3EN: Generative Relighting for 3D Environments</span>
-                </a>
-                <br>
-                <a href="https://xyxingx.github.io/">Xiaoyan Xing</a>,
-                <a href="https://henzler.github.io/">Philipp Henzler</a>,
-                <a href="https://hurjunhwa.github.io/">Junhwa Hur</a>,
-                <a href="https://bragilee.github.io/">Runze Li</a>, <br>
-                <strong>Jonathan T. Barron</strong>,
-                <a href="https://pratulsrinivasan.github.io/">Pratul P. Srinivasan</a>,
-                <a href="https://dorverbin.github.io/">Dor Verbin</a>
-                <br>
-                <em>SIGGRAPH</em>, 2026
-                <br>
-                <a href="https://gr3en-relight.github.io/">project page</a> /
-                <a href="https://arxiv.org/abs/2601.16272">arXiv</a>
-                <p></p>
-                <p>
-                Distilling the outputs of a video-to-video relighting diffusion model into a 3D reconstruction enables controllable 3D relighting of room-scale scenes.
-                </p>
-              </td>
-            </tr>
-
-          </tbody></table> -->
-
-          <!-- Projects -->
-          <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr>
-              <td>
-                <h2>Projects</h2>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          
-            <tr onmouseout="TrajNODE_stop()" onmouseover="TrajNODE_start()">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one" style="position: relative; width: 160px; height: auto; display: inline-block;">
-                  <div class="two" id="TrajNODE_image" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: opacity 0.3s; opacity: 0; z-index: 2;">
-                    <video width="100%" height="100%" style="display: block; object-fit: cover;" muted autoplay loop>
-                      <source src="images/TrajNODE_demo.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  
-                  <img src="images/TrajNODE_image.png" width="160" style="display: block; position: relative; z-index: 1;">
-                  
-                </div>
-                
-                <script type="text/javascript">
-                  function TrajNODE_start() {
-                    document.getElementById('TrajNODE_image').style.opacity = "1";
-                  }
-
-                  function TrajNODE_stop() {
-                    document.getElementById('TrajNODE_image').style.opacity = "0";
-                  }
-                  TrajNODE_stop();
-                </script>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="https://github.com/radamsfr/torchdiffeq">
-                  <span class="papertitle">TrajectoryNODE: Time-Optimal Trajectory Generation With State Constraints for Agile Robots</span>
-                </a>
-                <br>
-                <p></p>
-                <p>
+        <div class="social-links"><a href="mailto:radams4r@ucla.edu">Email</a>
+<a href="data/Ryu_Adams_CV.pdf">CV</a>
+<a href="https://www.linkedin.com/in/ryu-adams/">LinkedIn</a>
+<a href="https://github.com/radamsfr/">Github</a></div>
+      </div>
+      <a class="portrait" href="images/ryu-drone-spotlight-square.jpg"><img src="images/ryu-drone-spotlight-square.jpg" alt="Ryu Adams with a drone" width="240" height="240"></a>
+    </section>
+    <section class="section" id="research"><h2>Research</h2><p>
+                  I am broadly interested in intelligent robotic perception, navigation, and control, with a focus on safety guarantees in real-world uncertainty.
+                </p></section>
+    <section class="section" id="projects"><h2>Projects</h2><article class="project"><div class="project-media" tabindex="0"><img src="images/TrajNODE_image.png" alt="TrajectoryNODE: Time-Optimal Trajectory Generation With State Constraints for Agile Robots" loading="lazy"><video muted loop playsinline preload="none" src="images/TrajNODE_demo.mp4" aria-hidden="true"></video></div><div><h3><a href="https://github.com/radamsfr/torchdiffeq">
+<span class="papertitle">TrajectoryNODE: Time-Optimal Trajectory Generation With State Constraints for Agile Robots</span>
+</a></h3><p>
                 Designing a NeuralODE feedback system for generating time-optimal trajectories with state constraints.
-                </p>
-              </td>
-            </tr>
-
-            <tr onmouseout="jps_stop()" onmouseover="jps_start()">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one" style="position: relative; width: 160px; height: auto; display: inline-block;">
-                  <div class="two" id="JPS_image" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: opacity 0.3s; opacity: 0; z-index: 2;">
-                    <video width="100%" height="100%" style="display: block; object-fit: cover;" muted autoplay loop>
-                      <source src="images/JPS_demo.mp4" type="video/mp4">
-                      Your browser does not support the video tag.
-                    </video>
-                  </div>
-                  
-                  <img src="images/JPS_image.png" width="160" style="display: block; position: relative; z-index: 1;">
-                  
-                </div>
-                
-                <script type="text/javascript">
-                  function jps_start() {
-                    document.getElementById('JPS_image').style.opacity = "1";
-                  }
-
-                  function jps_stop() {
-                    document.getElementById('JPS_image').style.opacity = "0";
-                  }
-                  jps_stop();
-                </script>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                  <span class="papertitle">3D Jump Point Search Integration into <a href="https://github.com/vectr-ucla/stitcher">STITCHER</a></span>
-                <br>
-                <p></p>
-                <p>
+                </p></div></article><article class="project"><div class="project-media" tabindex="0"><img src="images/JPS_image.png" alt="3D Jump Point Search Integration intoSTITCHER" loading="lazy"><video muted loop playsinline preload="none" src="images/JPS_demo.mp4" aria-hidden="true"></video></div><div><h3><span class="papertitle">3D Jump Point Search Integration into <a href="https://github.com/vectr-ucla/stitcher">STITCHER</a></span></h3><p>
                 Implementation of <a href="https://github.com/KumarRobotics/jps3d">3D Jump Point Search</a> into STITCHER framework for waypoint generation.
-                </p>
-              </td>
-            </tr>
-
-            <tr onmouseout="RDML_docking_stop()" onmouseover="RDML_docking_start()">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one" style="position: relative; width: 160px; height: auto; display: inline-block;">
-                  <div class="two" id="RDML_docking_image" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; transition: opacity 0.3s; opacity: 0; z-index: 2;">
-                    <img src="images/dockingstation74.png" alt="RDML Docking" width="100%" height="100%" style="display: block; object-fit: cover;">
-                  </div>
-                  <img src="images/dockingstationsonar55.png" width="160" style="display: block; position: relative; z-index: 1;">
-                </div>
-                
-                <script type="text/javascript">
-                  function RDML_docking_start() {
-                    document.getElementById('RDML_docking_image').style.opacity = "1";
-                  }
-
-                  function RDML_docking_stop() {
-                    document.getElementById('RDML_docking_image').style.opacity = "0";
-                  }
-                  RDML_docking_stop();
-                </script>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="https://github.com/kzhang2/aoneus">
-                  <span class="papertitle">Underwater 3D Reconstruction using Opti-Acoustic Neural Radiance Fields (AONeuS)</span>
-                </a>
-                <br>
-                <p></p>
-                <p>
+                </p></div></article><article class="project"><div class="project-media" tabindex="0"><img src="images/dockingstationsonar55.png" alt="Underwater 3D Reconstruction using Opti-Acoustic Neural Radiance Fields (AONeuS)" loading="lazy"><img class="alternate" src="images/dockingstation74.png" alt="Camera view of docking station" loading="lazy"></div><div><h3><a href="https://github.com/kzhang2/aoneus">
+<span class="papertitle">Underwater 3D Reconstruction using Opti-Acoustic Neural Radiance Fields (AONeuS)</span>
+</a></h3><p>
                   Summer project at <a href="https://research.engr.oregonstate.edu/rdml/home">Oregon State University</a>, implementing AONeuS for underwater 3D reconstruction of docking station.
-                </p>
-              </td>
-            </tr>
-
-            <!-- <tr onmouseout="gr3en_stop()" onmouseover="gr3en_start()">
-              <td style="padding:16px;width:20%;vertical-align:middle">
-                <div class="one">
-                  <div class="two" id='gr3en_image'><video  width=100% height=100% muted autoplay loop>
-                  <source src="images/gr3en.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                  </video></div>
-                  <img src='images/gr3en.jpg' width="160">
-                </div>
-                <script type="text/javascript">
-                  function gr3en_start() {
-                    document.getElementById('gr3en_image').style.opacity = "1";
-                  }
-
-                  function gr3en_stop() {
-                    document.getElementById('gr3en_image').style.opacity = "0";
-                  }
-                  gr3en_stop()
-                </script>
-              </td>
-              <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href="https://gr3en-relight.github.io/">
-                  <span class="papertitle">GR3EN: Generative Relighting for 3D Environments</span>
-                </a>
-                <br>
-                <a href="https://xyxingx.github.io/">Xiaoyan Xing</a>,
-                <a href="https://henzler.github.io/">Philipp Henzler</a>,
-                <a href="https://hurjunhwa.github.io/">Junhwa Hur</a>,
-                <a href="https://bragilee.github.io/">Runze Li</a>, <br>
-                <strong>Jonathan T. Barron</strong>,
-                <a href="https://pratulsrinivasan.github.io/">Pratul P. Srinivasan</a>,
-                <a href="https://dorverbin.github.io/">Dor Verbin</a>
-                <br>
-                <em>SIGGRAPH</em>, 2026
-                <br>
-                <a href="https://gr3en-relight.github.io/">project page</a> /
-                <a href="https://arxiv.org/abs/2601.16272">arXiv</a>
-                <p></p>
-                <p>
-                Distilling the outputs of a video-to-video relighting diffusion model into a 3D reconstruction enables controllable 3D relighting of room-scale scenes.
-                </p>
-              </td>
-            </tr> -->
-
-          </tbody></table>
-              
-          
-          <!-- Misc., for when I have classes taught, talks, academic service, etc. -->
-          <table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr>
-              <td>
-                <h2>Misc.</h2>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="colored-box" style="background-color: #fcb97d;">
-                  <h2>Micropapers</h2>
-                  </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:middle">
-                <a href="https://arxiv.org/abs/2112.11687">Squareplus: A Softplus-Like Algebraic Rectifier</a>
-                <br>
-                <a href="https://arxiv.org/abs/2010.09714">A Convenient Generalization of Schlick's Bias and Gain Functions</a>
-                <br>
-                <a href="https://arxiv.org/abs/1704.07483">Continuously Differentiable Exponential Linear Units</a>
-                <br>
-                <a href="https://jonbarron.info/data/cvpr2023_llm_workshop_annotated.pdf">Scholars & Big Models: How Can Academics Adapt?</a>
-              </td>
-            </tr>
-
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="colored-box" style="background-color: #aaba9e;">
-                  <h2>Recorded Talks</h2>
-                  </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="https://www.youtube.com/watch?v=hFlF33JZbA0">Radiance Fields and the Future of Generative Media, 2025</a><br>				  
-                <a href="https://www.youtube.com/watch?v=h9vq_65eDas">View Dependent Podcast, 2024</a><br>
-                <a href="https://www.youtube.com/watch?v=4tDhYsFuEqo">Bay Area Robotics Symposium, 2023
-                </a><br>
-                        <a href="https://youtu.be/TvWkwDYtBP4?t=7604">EGSR Keynote, 2021</a><br>
-                <a href="https://www.youtube.com/watch?v=nRyOzHpcr4Q">TUM AI Lecture Series, 2020</a><br>
-                <a href="https://www.youtube.com/watch?v=HfJpQCBTqZs">Vision & Graphics Seminar at MIT, 2020</a>
-              </td>
-            </tr>
-
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="colored-box" style="background-color: #c6b89e;">
-                  <h2>Academic Service</h2>
-                  </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="https://iccv.thecvf.com/">Lead Area Chair, ICCV 2025</a>
-                <br>
-                <a href="https://cvpr.thecvf.com/Conferences/2025/Organizers">Lead Area Chair, CVPR 2025</a>
-                <br>
-                <a href="https://cvpr.thecvf.com/Conferences/2024/Organizers">Area Chair, CVPR 2024</a>
-                <br>
-                <a href="https://cvpr2023.thecvf.com/Conferences/2023/Organizers">Demo Chair, CVPR 2023</a>
-                <br>
-                <a href="https://cvpr2022.thecvf.com/area-chairs">Area Chair, CVPR 2022</a>
-                <br>
-                <a href="http://cvpr2021.thecvf.com/area-chairs">Area Chair & Award Committee Member, CVPR 2021</a>
-                <br>
-                <a href="http://cvpr2019.thecvf.com/area_chairs">Area Chair, CVPR 2019</a>
-                <br>
-                <a href="http://cvpr2018.thecvf.com/organizers/area_chairs">Area Chair, CVPR 2018</a>
-              </td>
-            </tr>
-            
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                  <div class="colored-box" style="background-color: #edd892;">
-                  <h2>Teaching</h2>
-                  </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="http://inst.eecs.berkeley.edu/~cs188/sp11/announcements.html">Graduate Student Instructor, CS188 Spring 2011</a>
-                <br>
-                <a href="http://inst.eecs.berkeley.edu/~cs188/fa10/announcements.html">Graduate Student Instructor, CS188 Fall 2010</a>
-                <br>
-                <a href="http://aima.cs.berkeley.edu/">Figures, "Artificial Intelligence: A Modern Approach", 3rd Edition</a>
-              </td>
-            </tr>
-            
-          </tbody></table> -->
-
-          <!-- Hobbies -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Hobbies</h2>
-                <p>
+                </p></div></article></section>
+    <section class="section" id="hobbies"><h2>Hobbies</h2><p>
                   In my free time, I enjoy running, rock climbing, eating good food, cafe-hopping, and reading.
-                </p>
-              </td>
-            </tr>
-          </tbody></table>
-
-          <!-- Page Caption -->
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr>
-              <td style="padding:0px">
-                <br>
-                <p style="text-align:right;font-size:small;">
-                  Stole this <a href="https://github.com/jonbarron/jonbarron_website">portfolio template</a> from Jon Barron.<br>
-                  Last updated: April 2026
-              </td>
-            </tr>
-          </tbody></table>
-
-        </td>
-      </tr>
-    </table>
-  </body>
+                </p></section>
+  </main>
+  <footer class="container site-footer">Ryu Adams · <a href="mailto:radams4r@ucla.edu">Contact</a></footer>
+</body>
 </html>
